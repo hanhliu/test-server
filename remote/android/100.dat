@@ -1,0 +1,86 @@
+{
+  "repack": true,
+  "debug": true,
+  "emulator": true,
+  "virtual_environment": true,
+  "root": true,
+  "unlock_bootloader": false,
+  "ssl_pinning": true,
+  "hook_tool": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+  ],
+  "version": "3.2.0",
+  "query_all_packages": false,
+  "performance_level": 1,
+  "adb": true,
+  "developer_options": true,
+  "screenshot": true,
+  "accessibility": true,
+  "trust_system_accessibility": true,
+  "trust_store_accessibility": false,
+  "whitelist_accessibility_signature_list": [
+    "eebd0f16e629af8b8381bfedfdd649605fe90f763f5cb7ba473eb9eef94d9af1",
+    "e843ee3da1195d6afb89caa3ce7427b08fc01fd878a24fa56e962c35c71d5e70",
+    "58ed1e950ea2a418958420375aba30d4ddff35e726463a8cd669954170cf93cd",
+    "2d6de59a54b8b543e324956494f4c77f3ce07e3d221c19bae6a64e4f0d47359e",
+    "beaccd0e280ef40255d9391dcde6a6004928828fbb153910d3fa507d3e5b8c78",
+    "0188c3d31232b9f866a0d5342090f875e4318c5d0ad6de83575c0f8d93ea64cc",
+    "d5d5e7c51a0d519516f30038ed80172924c5fac8eaedcaf41fffa96d6511f2c5",
+    "71a02a985fe14c1aee697a27ed7656df194e9cf6a22cfbab3f751e6f54afed57",
+    "d6829a71ba85b25291188a5d87fa8219a2b5d0662c5e11c1872234a817d8345c",
+    "24e06c04c208048f19f1c993b4dda4430ea8b06db8375ea0e37b834696b9ac3a",
+    "7b5ad55180a48a1f30f35377c0f9e5f911bf942fb4cf83eba255a0ebf580beef",
+    "31f4ff2ed0448c6de8561a1b5358b25e32f3827c2cd9163b061b62cfb4f1ed18",
+    "c89e708980205f9808e20b7aa9bb713f42ee412283d33162b8f74e7155179a53",
+    "b925136f3ea7c0a1951690a1ab313910da81f40994a85342ec622888f1287051",
+    "6212a48eee612c18c980199345c4c774d9e7b3561a8356b116c206be17914d04"
+  ],
+  "rewrite_network": false,
+  "trusted_installer_list": [
+    "com.android.vending"
+  ],
+  "unknown_sources": false,
+  "custom_rom": true,
+  "enable_device_information": true,
+  "hide_overlay": true,
+  "encrypt_percent": 20,
+  "obfuscate": true,
+  
+  "obfuscate_rules": [
+    
+  ],
+  "hide_accessibility_text": true,
+
+
+  "block_blacklist_package": true,
+  "blacklist_package_list": [
+    "com.sextest.test"
+  ],
+  "screen_mirroring": true,
+  "work_profile": true,
+  "task_hijacking": false,
+
+  "exit_url": "https://s.bshield.io/e",
+  "server_url": "https://example.com/xqz",
+  "dashboard_key": "<public_key_to_encrypt_report>",
+
+  "app_package": "vn.tnex.consumer",
+  "remote_config_url": "https://localhost:8443/remote/android",
+
+  "min_initial_delay": 3000,
+  "max_initial_delay": 10000,
+  "min_period": 30000,
+  "max_period": 40000
+}
